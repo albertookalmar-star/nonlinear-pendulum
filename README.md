@@ -8,7 +8,8 @@ The angular displacement of a simple pendulum, which is a pendulum modelled as a
 $$
 \sin(\theta) \approx \theta
 $$
- is used. This means the ODE that utilises this approximation is linear. It is given below, where t represents time, theta represents angular displacement from the defined equilibrium position, g represents the gravitational field strength, and L represents the length of the pendulum:
+is used. This means the ODE that utilises this approximation is linear. It is given below, where t represents time, theta represents angular displacement from the defined equilibrium position, g represents the gravitational field strength, and L represents the length of the pendulum:
+
 $$
 \frac{d^2 \theta}{dt^2} + \frac{g}{L}\theta = 0
 $$
@@ -18,6 +19,7 @@ T=2 \pi \sqrt{\frac{L}{g}}
 $$
 
 In cases where higher precision is required, the small angle approximation may produce too much of an error for it to be suitable. One of the main areas where this error is significant is in the computation of the period of the pendulum. The nonlinear ODE which does not make use of the small angle approximation is below, where all symbols have the usual meanings:
+
 $$
 \frac{d^2 \theta}{dt^2} + \frac{g}{L}\sin(\theta) = 0
 $$
