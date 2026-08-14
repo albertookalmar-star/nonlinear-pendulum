@@ -1,7 +1,7 @@
 # An Analytical Comparison Of Pendulum Periods Between Linear And Nonlinear Models
 
 ## Aim
-The aim of this project is to analyse how the solutions to the linear and nonlinear ODE models, represented by angular displacement as a function of time, differ and to determine at what value of angular displacement there is a 5% deviation in the period of oscillation between the linear and nonlinear models.
+The aim of this project is to analyse how the solutions to the linear and nonlinear ODE models, represented by angular displacement as a function of time, differ and to determine at what value of angular displacement the nonlinear model deviates from the linear model by approximately 5%
 
 ## Introduction
 The angular displacement of a simple pendulum, which is a pendulum modelled as an idealised system, can be described using an ordinary differential equation (ODE). In many cases, where we do not require a high level of precision, the small angle approximation 
