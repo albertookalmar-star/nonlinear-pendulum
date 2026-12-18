@@ -1,4 +1,4 @@
-# An Analytical Comparison Of Pendulum Periods Between Linear And Nonlinear Models
+# A Numerical Comparison Of Pendulum Periods Between Linear And Nonlinear Models
 
 ## Aim
 The aim of this project is to analyse how the solutions to the linear and nonlinear ODE models, represented by angular displacement as a function of time, differ and to determine at what value of angular displacement the nonlinear model deviates from the linear model by approximately 5%
@@ -27,6 +27,10 @@ $$
 ## Methodology
 The linear and nonlinear ODEs were solved computationally using Python, specifically functions from a library called SciPy. After the solutions were obtained, the resulting data was then handled and manipulated using NumPy, before being visualised using functions from the Matplotlib.pyplot library. The graphs that were generated were then used to compare the solutions of each ODE and to determine the period of oscillation for each model.
 
+## Results
+The linear model predicts a period of oscillation that does not depend on the initial angular displacement, whereas the nonlinear model predicts an increasing period as the initial angular displacement is increased.
+
+Using the numerical methods outlined in the methodology section, the initial angular displacement at which the nonlinear period exceeds the linear period by 5% was found to be approximately 50.95 degrees.
 ## Repository Guide
 
 - 'README.md` - Overview of the project as a whole
@@ -34,13 +38,10 @@ The linear and nonlinear ODEs were solved computationally using Python, specific
 - `requirements.txt` - List outlining all required python libraries 
 
 -**Code**
-  - `nonlinear-pendulum.ipynb` - Jupyter notebook containing computational analysis
+  - `nonlinear-pendulum.ipynb` - Jupyter notebook containing computational analysis, theoretical framework, analysis and conclusion
 
--**Figures**
--  Folder containing figures utilised in analysis
 
--**Report**
-  - `report.tex` - LaTex source file for the report of the project
+-
 
 
 
